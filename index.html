@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rick's Board of Pain – Sprint 🔥</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<nav class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon">🔥</div>
+    <div>
+      <div class="logo-text">Rick's Projects</div>
+      <div class="logo-sub">Suffering & Growth</div>
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Planning</div>
+    <div class="sidebar-item"><span class="icon">📋</span> Backlog</div>
+    <div class="sidebar-item active"><span class="icon">⚡</span> Board of Pain</div>
+    <div class="sidebar-item"><span class="icon">🗓️</span> Roadmap</div>
+    <div class="sidebar-item"><span class="icon">📈</span> Reports</div>
+  </div>
+
+  <hr class="sidebar-divider" />
+
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Development</div>
+    <div class="sidebar-item"><span class="icon">🔗</span> Code</div>
+    <div class="sidebar-item"><span class="icon">🚀</span> Releases</div>
+  </div>
+
+  <hr class="sidebar-divider" />
+
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Operations</div>
+    <div class="sidebar-item"><span class="icon">📣</span> Announcements</div>
+    <div class="sidebar-item"><span class="icon">⚙️</span> Project settings</div>
+  </div>
+
+  <div class="sidebar-avatar-section">
+    <div class="avatar-circle">R</div>
+    <div>
+      <div class="avatar-name">Rick</div>
+      <div class="avatar-role">Best Manager™</div>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <a href="#">Projects</a>
+    <span class="topbar-sep">/</span>
+    <a href="#">Rick's Team</a>
+    <span class="topbar-sep">/</span>
+    <span class="current">Board of Pain</span>
+  </div>
+
+  <!-- BANNER -->
+  <div class="banner">
+    <span class="banner-emoji">🎉</span>
+    <span><strong>Sprint "Thanks, Rick" is LIVE</strong> – A tribute from a grateful coworker, Maquenzie! Our final standup. Nothing and no one to chase. Pure appreciation.</span>
+  </div>
+
+  <!-- BOARD HEADER -->
+  <div class="board-header">
+    <div class="board-title-row">
+      <div>
+        <div class="board-title">Rick's Board of Pain <span class="sprint-badge">Active Sprint</span></div>
+        <div class="board-meta">Sprint "Thanks, Rick" &nbsp;·&nbsp; June 2025 → Always &nbsp;·&nbsp; 3 columns &nbsp;·&nbsp; 1 epic: The Rick Experience</div>
+      </div>
+      <div class="board-actions">
+        <button class="btn btn-secondary">Share board</button>
+        <button class="btn btn-primary">Complete Sprint 🏁</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FILTER ROW -->
+  <div class="filter-row">
+    <span class="filter-label">Assignee:</span>
+    <div class="filter-avatar" title="Rick">R</div>
+    <div class="filter-avatar" style="background:#0052CC" title="Maquenzie">M</div>
+    &nbsp;|&nbsp;
+    <span class="filter-label">Epic:</span>
+    <span class="epics-tag">🔥 The Rick Experience</span>
+    <span class="epics-tag" style="background:#E3FCEF; color:#006644;">🌱 Growth & Learning</span>
+    <span class="epics-tag" style="background:#FFFAE6; color:#974F0C;">⭐ Why He's the Best</span>
+  </div>
+
+  <!-- BOARD BODY -->
+  <div class="board-body">
+
+    <!-- COLUMN 1: PAINS -->
+    <div class="column">
+      <div class="column-header">
+        <div class="column-title">
+          <div class="col-dot" style="background:#DE350B;"></div>
+          Rick's Pains
+          <span class="column-count">7</span>
+        </div>
+        <span style="font-size:16px; cursor:pointer; color:#97A0AF;">+</span>
+      </div>
+      <div class="column-cards">
+
+        <div class="card" onclick="openModal('PAIN-001', '🤷 Dead Ends With No Contact Info', 'The scenario: Rick is hunting for an answer, asks the right person, and gets hit with the dreaded \"uhh, we don\'t know.\" Full stop. No contact info. No \"try so-and-so.\" No thread to pull. Just a wall. Rick needs someone to chase — give him a name, an email, a carrier pigeon. Anything.', 'Bug', '🔴 Highest', 'Rick', '#DE350B', 'The Rick Experience')">
+          <div class="card-label label-red">🔴 Bug</div>
+          <div class="card-title">"We don't know" — with no contact info or next steps</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🐛</span> PAIN-001</div>
+            <span class="priority-icon" title="Highest priority">🔴</span>
+            <div class="card-assignee" style="background:#DE350B">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('PAIN-002', '☎️ xOps: Always Calling, Never Responsible', 'xOps rings the moment a deployment goes sideways — not to help, but to assign blame. Straight to us. Every time. Rick has sat through more of these calls than any human should. The scoreboard does not reflect reality. We are not the problem.', 'Bug', '🔴 High', 'xOps', '#DE350B', 'The Rick Experience')">
+          <div class="card-label label-red">🔴 Bug</div>
+          <div class="card-title">xOps — calls constantly and blames us when deployments go wrong</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🐛</span> PAIN-002</div>
+            <span class="priority-icon">🟠</span>
+            <div class="card-assignee" style="background:#DE350B">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('PAIN-003', '⏱️ CAB: A Tragedy in Milliseconds', 'Rick\'s CR was RIGHT THERE. Mere seconds from approval. Then CAB moved on. Change not approved. The CR, the prep, the waiting — all of it — gone in a blink. This is not a bug. This is a crime. A very bureaucratic, meeting-scheduled crime.', 'Critical', '🔴 Critical', 'CAB', '#DE350B', 'The Rick Experience')">
+          <div class="card-label label-red">🚨 Critical</div>
+          <div class="card-title">CAB — missed our CR by mere seconds. Not approved.</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🐛</span> PAIN-003</div>
+            <span class="priority-icon">🔴</span>
+            <div class="card-assignee" style="background:#DE350B">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('PAIN-004', '🐱 Cats (Yes, Really)', 'Cats. Soft. Tiny. Objectively adorable. And yet — Rick is not a fan. This ticket has been raised in disbelief and remains unresolved. No root cause identified. No fix in sight. Some things in this world simply cannot be explained. (The cat community would like to formally contest this pain item.)', 'Won\'t Fix', '😤 Personal', 'Rick', '#6554C0', 'The Rick Experience')">
+          <div class="card-label label-purple">🐾 Won't Fix</div>
+          <div class="card-title">Cats. (Respectfully — they are wonderful and he is wrong.)</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🐛</span> PAIN-004</div>
+            <span class="priority-icon">😤</span>
+            <div class="card-assignee" style="background:#6554C0">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('PAIN-005', '🐕 Dog Adventures — Now Under Scrutiny', 'Rick just wants to take his dogs somewhere fun and outdoorsy. A trail. A park. A good romp. But these days, dog owners face more judgment and restrictions than ever before. Rick\'s dogs are good boys. The world needs to act accordingly.', 'Story', '🟠 Medium', 'Society', '#FF8B00', 'The Rick Experience')">
+          <div class="card-label label-orange">🐕 Story</div>
+          <div class="card-title">Can't take his dogs on fun outdoor adventures — owners get scrutinized now</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">📖</span> PAIN-005</div>
+            <span class="priority-icon">🟠</span>
+            <div class="card-assignee" style="background:#FF8B00">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('PAIN-006', '💸 Finance: IT-Finance List Update Requests', 'Finance wants updates on the IT-finance list. Again. Rick has provided updates. He will provide more updates. The list grows. The requests do not slow. Somewhere, a spreadsheet is waiting. It is always waiting.', 'Task', '🟡 Medium', 'Finance Dept', '#FF8B00', 'The Rick Experience')">
+          <div class="card-label label-orange">💸 Task</div>
+          <div class="card-title">Finance department asking for updates on the IT-finance list</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">✅</span> PAIN-006</div>
+            <span class="priority-icon">🟡</span>
+            <div class="card-assignee" style="background:#FF8B00">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('PAIN-007', '🦗 A Team With Nothing to Demo', 'Demo day arrives. The room is ready. Rick is ready. And then... crickets. Nothing to show. The sprint happened. Work was supposedly done. But the demo slot is just a void. Rick\'s face during these moments could fill a masterclass on professional restraint.', 'Bug', '🟠 High', 'The Team', '#DE350B', 'The Rick Experience')">
+          <div class="card-label label-red">🔴 Bug</div>
+          <div class="card-title">A team arriving to demo day with nothing to demo</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🐛</span> PAIN-007</div>
+            <span class="priority-icon">🟠</span>
+            <div class="card-assignee" style="background:#DE350B">T</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- COLUMN 2: LESSONS LEARNED -->
+    <div class="column">
+      <div class="column-header">
+        <div class="column-title">
+          <div class="col-dot" style="background:#00B8D9;"></div>
+          Things Rick Taught Me
+          <span class="column-count">7</span>
+        </div>
+        <span style="font-size:16px; cursor:pointer; color:#97A0AF;">+</span>
+      </div>
+      <div class="column-cards">
+
+        <div class="card" onclick="openModal('LEARN-001', '🎯 Manage Stakeholder Expectations', 'Don\'t just absorb every requirement that comes your way and nod along. Rick taught me that managing stakeholders means pushing back, asking questions, setting realistic expectations, and not letting scope balloon unchecked. You\'re a partner, not an order taker.', 'Lesson', '⭐ Legendary', 'Rick', '#0052CC', 'Growth & Learning')">
+          <div class="card-label label-blue">📘 Lesson</div>
+          <div class="card-title">Manage stakeholder expectations — don't just take everything in</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">📗</span> LEARN-001</div>
+            <span class="priority-icon">⭐</span>
+            <div class="card-assignee" style="background:#0052CC">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('LEARN-002', '🔍 If DevOps Asks You to Raise a CR — Ask Why', 'From my intern days: if DevOps comes to you asking for a Change Request, don\'t just open the form. Ask why. What\'s the change? What\'s the reason? What\'s the risk? Rick drilled this into me early.', 'Lesson', '⭐ Legendary', 'Rick', '#0052CC', 'Growth & Learning')">
+          <div class="card-label label-blue">📘 Lesson</div>
+          <div class="card-title">If DevOps asks you to raise a CR — ask them why first</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">📗</span> LEARN-002</div>
+            <span class="priority-icon">⭐</span>
+            <div class="card-assignee" style="background:#0052CC">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('LEARN-003', '🏎️ PEAK Corporate Lingo (A Masterclass)', 'Rick introduced me to a vocabulary that cannot be taught in any classroom. \"Cadillac version.\" \"Headless chickens.\" Metaphors so vivid they leave a mark. I will be deploying these phrases for the rest of my career. They are part of me now. There is no going back.', 'Lesson', '⭐ Cultural', 'Rick', '#6554C0', 'Growth & Learning')">
+          <div class="card-label label-purple">🎙️ Lingo</div>
+          <div class="card-title">"Cadillac version," "headless chickens" — PEAK corporate metaphors</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">📗</span> LEARN-003</div>
+            <span class="priority-icon">⭐</span>
+            <div class="card-assignee" style="background:#6554C0">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('LEARN-004', '😤 How to Handle Upset People (lol)', 'Rick has a gift. When someone is upset — frustrated, irrational, loud, wrong — he knows exactly how to respond. Calm and collected. Most of time... but always professional and wrapped in humor!', 'Lesson', '⭐ Legendary', 'Rick', '#0052CC', 'Growth & Learning')">
+          <div class="card-label label-blue">📘 Lesson</div>
+          <div class="card-title">How to handle upset people — with grace (lol)</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">📗</span> LEARN-004</div>
+            <span class="priority-icon">⭐</span>
+            <div class="card-assignee" style="background:#0052CC">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('LEARN-005', '🧭 Never Lose Sight of the End Goal', 'When the noise gets loud and the blockers pile up, Rick always brought it back to: what are we actually trying to achieve here? The end goal is the anchor. Everything else is just weather. Keep your eyes on it even when the work gets messy.', 'Lesson', '⭐ Legendary', 'Rick', '#00875A', 'Growth & Learning')">
+          <div class="card-label label-green">🌱 Growth</div>
+          <div class="card-title">Never lose sight of the end goal</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">📗</span> LEARN-005</div>
+            <span class="priority-icon">⭐</span>
+            <div class="card-assignee" style="background:#00875A">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('LEARN-006', '🔧 There Is Always a Way Forward', 'Hit a wall? Rick doesn\'t accept \"impossible.\" There is always a workaround, a creative path, a different angle. This mindset — that progress is always possible if you look hard enough — is one of the most valuable things I\'ve taken away from working with him.', 'Lesson', '⭐ Legendary', 'Rick', '#0052CC', 'Growth & Learning')">
+          <div class="card-label label-blue">📘 Lesson</div>
+          <div class="card-title">There is ALWAYS a way to continue — there is always a workaround</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">📗</span> LEARN-006</div>
+            <span class="priority-icon">⭐</span>
+            <div class="card-assignee" style="background:#0052CC">R</div>
+          </div>
+        </div>
+
+        <div class="card" onclick="openModal('LEARN-007', '⏩ Don\'t Over-Polish the Small Stuff', 'On a big project, it\'s easy to get lost in one tiny detail and forget that ten other things need attention. Rick taught me to recognize when I\'m over-investing in a small piece and redirect that energy where the real work is. Progress over perfection, always.', 'Lesson', '⭐ High', 'Rick', '#00875A', 'Growth & Learning')">
+          <div class="card-label label-green">🌱 Growth</div>
+          <div class="card-title">Don't spend too much time on tiny details — there's always work elsewhere</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">📗</span> LEARN-007</div>
+            <span class="priority-icon">⭐</span>
+            <div class="card-assignee" style="background:#00875A">R</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- COLUMN 3: WHY HE'S THE BEST -->
+    <div class="column column-gold">
+      <div class="column-header">
+        <div class="column-title">
+          <div class="col-dot" style="background:#FFD700; box-shadow: 0 0 6px #FFD700;"></div>
+          Why He's the Best Manager
+          <span class="column-count" style="background:#FFE680; color:#7A5C00;">9</span>
+        </div>
+        <span style="font-size:16px; cursor:pointer; color:#97A0AF;">+</span>
+      </div>
+      <div class="column-cards">
+
+        <div class="card card-tribute" onclick="openModal('GOAT-001', '🤝 Always There — No Matter What', 'Even though Rick assigned me work and had a full plate of his own, there was never a single moment where I felt I couldn\'t reach out to him. For help, for guidance, for a random fact about cats. He was genuinely, consistently available. That kind of accessibility isn\'t a given — it\'s a choice he made every day.', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">👑 GOAT</div>
+          <div class="card-title">Always reachable — for help, guidance, or random cat chat</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-001</div>
+            <span class="priority-icon">👑</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">R</div>
+          </div>
+        </div>
+
+        <div class="card card-tribute" onclick="openModal('GOAT-002', '💡 Clarity Above All', 'Rick uses examples. Lots of them. Real ones, specific ones, ones that actually land. He never just said \"do the thing\" — he showed you what \"the thing\" looked like in practice. By the time he was done talking, everyone in the room was on the same page. That is a skill.', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">👑 GOAT</div>
+          <div class="card-title">Brings clarity with examples — ensures everyone's aligned</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-002</div>
+            <span class="priority-icon">👑</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">R</div>
+          </div>
+        </div>
+
+        <div class="card card-tribute" onclick="openModal('GOAT-003', '🚀 No Dilly Dallying (But Still Fun)', 'Rick does not tolerate wasted time. If there\'s work to do, we do it. No wandering. No stretching a 20-minute task into a 2-hour saga. But — and this is important — that efficiency never killed the fun. We still laughed. We still had a good time.', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">👑 GOAT</div>
+          <div class="card-title">No dilly dallying! (But that didn't mean we didn't have fun)</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-003</div>
+            <span class="priority-icon">👑</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">R</div>
+          </div>
+        </div>
+
+        <div class="card card-tribute" onclick="openModal('GOAT-004', '🗣️ Fully Clocked In on the Lingo', 'Rick is fluent in the current vernacular and it is genuinely delightful. I hope he keeps \"clockin it\" and continues to find a plethora of \"twins\" wherever he goes. The fact that he keeps up is part of what makes him easy to talk to — he meets you where you are.', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">👑 GOAT</div>
+          <div class="card-title">Up to date with the lingo — still "clockin it," finding his "twins"</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-004</div>
+            <span class="priority-icon">👑</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">R</div>
+          </div>
+        </div>
+
+        <div class="card card-tribute" onclick="openModal('GOAT-005', '😂 Truly, Genuinely Funny', 'Every single one of our conversations started with a joke. Not a forced \"haha let\'s get going\" joke — a real one. Rick is actually funny. Fair warning though: some people might find those jokes a little spicy. That\'s part of the charm. You had to be there.', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">👑 GOAT</div>
+          <div class="card-title">Actually hilarious — every convo opened with a joke (disclaimer included)</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-005</div>
+            <span class="priority-icon">👑</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">R</div>
+          </div>
+        </div>
+
+        <div class="card card-tribute" onclick="openModal('GOAT-006', '🛡️ Cancel Culture Should Be Afraid of Rick', 'Rick says what he means. He doesn\'t perform niceness. He doesn\'t sanitize himself for the crowd. He\'s real — and in a world increasingly optimized for optics, that authenticity is rare and valuable. Cancel culture would simply not survive Rick.', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">👑 GOAT</div>
+          <div class="card-title">Cancel culture should genuinely be afraid of Rick</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-006</div>
+            <span class="priority-icon">👑</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">R</div>
+          </div>
+        </div>
+
+        <div class="card card-tribute" onclick="openModal('GOAT-007', '⚡ Efficiency Incarnate', 'Rick keeps the team on their toes. Not in a stressful, micromanaging way — but in a \"let\'s not waste a good day\" way. He ensured we were working hard and moving forward. Productivity didn\'t feel like pressure. It felt like momentum.', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">👑 GOAT</div>
+          <div class="card-title">Keeps us efficient — on our toes and working hard</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-007</div>
+            <span class="priority-icon">👑</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">R</div>
+          </div>
+        </div>
+
+        <div class="card card-tribute" onclick="openModal('GOAT-008', '📞 The Check-Ins', 'Rick makes time to call. Not for a status update — to check in. To ask if you\'re OK. To make sure things are going well outside of work too. In a world of async everything, he picked up the phone. Those calls mattered more than he probably knows.', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">👑 GOAT</div>
+          <div class="card-title">Regular check-ins — calls to make sure we're genuinely OK</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-008</div>
+            <span class="priority-icon">👑</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">R</div>
+          </div>
+        </div>
+
+        <div class="card card-tribute" onclick="openModal('GOAT-009', '❤️ Rick Cares — And It Shows', 'He may not say it all the time. But the love and care he puts into developing his team — especially the juniors like me — makes it undeniable. I wish to be as clever, as perseverant, and as genuinely caring as my very first manager: Rick Artiga. Thank you for everything. 💛', 'GOAT', '👑 Legendary', 'Rick', '#FFD700', 'Why He\'s the Best')">
+          <div class="card-label" style="background:#FFF9C4; color:#7A5C00;">🎓 Tribute</div>
+          <div class="card-title">Rick Artiga — my very first manager, and truly the best 💛</div>
+          <div class="card-footer">
+            <div class="ticket-id"><span class="type-icon">🏆</span> GOAT-009</div>
+            <span class="priority-icon">🎓</span>
+            <div class="card-assignee" style="background:#FFD700; color:#7A5C00;">M</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- end board-body -->
+</div><!-- end main -->
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="closeModal(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-ticket" id="modal-ticket-id"></span>
+      <button class="modal-close" onclick="document.getElementById('modal').classList.remove('open')">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-title" id="modal-title"></div>
+      <div class="modal-desc" id="modal-desc"></div>
+      <div class="modal-meta">
+        <div class="meta-item"><label>Issue type</label><span id="modal-type"></span></div>
+        <div class="meta-item"><label>Priority</label><span id="modal-priority"></span></div>
+        <div class="meta-item"><label>Assignee</label><span id="modal-assignee"></span></div>
+        <div class="meta-item"><label>Epic</label><span id="modal-epic"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
